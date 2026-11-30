@@ -7,6 +7,7 @@ import insulaCatalog from "../assets/projects/insula-catalog.png";
 import miradaWindow from "../assets/projects/mirada-window.jpg";
 import modulaRadio from "../assets/projects/modula-radio.png";
 import nuxDashboard from "../assets/projects/nux-dashboard.png";
+import pantallaGaming from "../assets/projects/pantalla-gaming.png";
 import pautaPrinciples from "../assets/projects/pauta-principles.png";
 import terminaTerminal from "../assets/projects/termina-terminal.png";
 import torrentaTransfers from "../assets/projects/torrenta-transfers.png";
@@ -48,6 +49,10 @@ const screenshots: Record<string, ProjectScreenshot> = {
   nux: {
     src: nuxDashboard,
     alt: "The Nux UPS dashboard showing battery charge, load, runtime, voltage history, and device variables.",
+  },
+  pantalla: {
+    src: pantallaGaming,
+    alt: "Pantalla's Gaming page for an AORUS FI32U, with picture-mode buttons and Gigabyte-only controls for Black Equalizer, overdrive, Aim Stabilizer and Super Resolution.",
   },
   pauta: {
     src: pautaPrinciples,

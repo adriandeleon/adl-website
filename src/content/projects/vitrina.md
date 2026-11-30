@@ -1,6 +1,6 @@
 ---
 title: "Vitrina"
-summary: "The signed apt repository for Editora, Termina, Torrenta, Mirada, Nux, Modula and jkit — rebuilt from each app's latest GitHub release, so apt upgrade keeps them current."
+summary: "The signed apt repository for Editora, Termina, Torrenta, Mirada, Nux, Modula, jkit and Pantalla — rebuilt from each app's latest GitHub release, so apt upgrade keeps them current."
 order: 9
 status: "Active"
 tech: ["Bash", "GitHub Actions", "GitHub Pages", "apt", "GnuPG"]
@@ -10,8 +10,8 @@ year: "2026–"
 ---
 
 *Vitrina* is Spanish for a shop window. It is the apt repository for the
-apps on this site — Editora, Termina, Torrenta, Mirada, Nux, Modula and jkit —
-so on Debian, Ubuntu and their derivatives they install with
+apps on this site — Editora, Termina, Torrenta, Mirada, Nux, Modula, jkit and
+Pantalla — so on Debian, Ubuntu and their derivatives they install with
 `sudo apt install editora` and stay current with `sudo apt upgrade`, for amd64
 and, where an app ships one, arm64.
 
