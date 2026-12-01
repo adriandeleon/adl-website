@@ -6,6 +6,7 @@ import editoraWelcome from "../assets/projects/editora-welcome.png";
 import insulaCatalog from "../assets/projects/insula-catalog.png";
 import miradaWindow from "../assets/projects/mirada-window.jpg";
 import modulaRadio from "../assets/projects/modula-radio.png";
+import nocturnaClock from "../assets/projects/nocturna-clock.png";
 import nuxDashboard from "../assets/projects/nux-dashboard.png";
 import pantallaGaming from "../assets/projects/pantalla-gaming.png";
 import pautaPrinciples from "../assets/projects/pauta-principles.png";
@@ -45,6 +46,10 @@ const screenshots: Record<string, ProjectScreenshot> = {
   modula: {
     src: modulaRadio,
     alt: "The Modula FM radio interface tuned to 106.9 MHz, with a live spectrum, presets, and stereo controls.",
+  },
+  nocturna: {
+    src: nocturnaClock,
+    alt: "Nocturna showing the time, date and battery level in large digits on a black screen.",
   },
   nux: {
     src: nuxDashboard,
