@@ -68,7 +68,7 @@ command's key and what it does, and keeps commands that can't run right now in t
 the reason. On first launch you choose a keymap: Emacs, CUA, Sublime Text, VS Code or IntelliJ IDEA,
 plus an optional Vim mode.
 
-![The command palette after typing "fold": each matching command with its Emacs key, and what the selected one does](./editora/command-palette.png)
+![The command palette after typing fold: each matching command with its Emacs key, and what the selected one does](./editora/command-palette.png)
 
 ### Language servers and a debugger
 
@@ -99,7 +99,7 @@ full-tab report on every one of them: whether each is installed, which version, 
 **Turn On** or **Settings…** button on the rows that need one. It's the place to start when a
 language server or debugger won't.
 
-![The Doctor tab: the Build Tools section with each tool and its path, five not installed, AI & Agents turned off with Turn On, and the other sections folded to one OK line each](./editora/doctor.png)
+![The Doctor tab: the Build Tools section with each tool and its path, five not installed, AI and Agents turned off with Turn On, and the other sections folded to one OK line each](./editora/doctor.png)
 
 ### An MCP server for your agent (beta)
 
